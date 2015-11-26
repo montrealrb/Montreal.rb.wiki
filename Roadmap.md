@@ -12,7 +12,7 @@
 
 ### Milestone 1a - Theme: Basic Content Management
 
-- [ ] manage and display news items 
+- [x] manage and display news items 
 - [ ] manage and display events
 - [ ] manage and display pages
 - [ ] implement authentication
