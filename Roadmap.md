@@ -12,30 +12,36 @@
 
 ### Milestone 1a - Theme: Basic Content Management
 
-- [x] manage and display news items 
-- [ ] manage and display events
-- [ ] manage and display pages
+- [x] manage news items
+- [x] display news items 
+- [x] manage events
+- [ ] display events
+- [ ] manage pages
+- [x] display pages
 - [ ] implement authentication
 
 ### Milestone 1b - Theme: Extended Content Management
 
-- [ ] manage and display members
-- [ ] manage and display organizations
+- [ ] manage members
+- [ ] display members
+- [x] manage organizations 
+- [ ] display organizations
 
 ### Milestone 2a - Theme: Home Page Aggregation
 
 - [ ] aggregate news, events on home page
-- [ ] display recent events on home page (sidebar)
+- [x] display recent events on home page (sidebar)
 
 ### Milestone 2b - Theme: Event Management with Talks
 
-- [ ] manage and display talks assigned to events
+- [ ] manage talks assigned to events
+- [ ] display talks assigned to events
 - [ ] assign members to talks
 - [ ] display talks for a member
 
 ### Milestone 2c - Theme: Event Management with Locations
 
-- [ ] manage and display locations assigned to events
+- [x] manage locations and assign locations to events
 - [ ] display a location for an event
 
 ### Milestone 2d - Theme: Event Management with Sponsors
@@ -45,7 +51,8 @@
 
 ### Milestone 2e - Theme: Jobs Management
 
-- [ ] manage and display jobs
+- [x] manage jobs
+- [ ] display jobs
 - [ ] assign an organization to a job posting
 
 ### Future milestones
