@@ -1,5 +1,3 @@
-# Changelog
-
 ## Release 2015-12-15
 
 ![homepage](http://storage.thouret.com.s3.amazonaws.com/monosnap/Montreal.rb_2015-12-14_19-10-44.jpg)
