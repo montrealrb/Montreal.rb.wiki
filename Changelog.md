@@ -14,3 +14,7 @@
 - Wordpress posts imported in `news_items` table
 - Last 4 most recent posts displayed (until others are cleaned up)
 - English `About Us` page
+
+## Wordpress Website
+
+![homepage-wordpress](http://storage.thouret.com.s3.amazonaws.com/monosnap/Montreal.rb_2015-12-14_19-56-55.jpg)
